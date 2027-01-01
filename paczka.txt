@@ -1,0 +1,7 @@
+gra=2
+silnik=1
+plik=gra-2.z
+rozmiar=10559430
+sha=ef2a8229e41b0cdb0f5c8a440c63ae1180e87c6d81b1ca219460f42d66f122c6
+opis=Próbna paczka. Po niej w menu pojawi się napis, że aktualizacja działa.
+podpis=304602210085bb3e0540754dcbddc133a8116ad4554b3af3e5a2b2a60cabd4f2ac3ba05a01022100973f10c2efd27b291a7898b8392545d0fe2669658ad283d50e1d76eafaa65c79
