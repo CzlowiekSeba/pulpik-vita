@@ -1,3 +1,8 @@
-# Pulpik na PS Vitę
+# Gry na PS Vitę
 
-Aktualizacje gry pobierane przez samą grę. Dla dorosłych.
+- **Pulpik**: zwierzak, który wszystko czuje.
+- **O psie, który jeździł bentlejem**: demo.
+- **Klucha**: wszystko się zmieści. Pełne 3D.
+- **Dokurwiony Pobieracz Slopu Extreme**: pobiera powyższe na kartę.
+
+Dla dorosłych. Gry rysowane kartą graficzną wymagają pliku `libshacccg.suprx` na konsoli.
